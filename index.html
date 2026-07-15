@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gehad Gamal — Front-End Developer</title>
+    <meta name="description"
+        content="Portfolio of Gehad Gamal, a Front-End Developer specializing in HTML, CSS, JavaScript and React." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ===== NAV ===== -->
+    <header class="nav" id="home">
+        <div class="nav-inner">
+            <a href="#home" class="logo">Portfolio<span class="dot">.</span></a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light mode">
+                    <span id="themeIcon">🌙</span>
+                </button>
+                <button class="burger" id="burger" aria-label="Open menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-inner">
+
+            <div class="hero-text">
+                <span class="badge"><span class="badge-dot"></span>Available for work</span>
+
+                <h1 class="hero-title">Hi, I'm <span class="accent-text">Gehad Gamal</span></h1>
+
+                <div class="hero-role">
+                    <span class="code-symbol">&lt;</span><span id="typedRole"></span><span class="cursor">|</span>
+                </div>
+
+                <p class="hero-desc">
+                    I build fast, accessible and beautiful web interfaces with modern technologies —
+                    turning ideas into clean, responsive experiences.
+                </p>
+
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-outline">Let's Talk</a>
+                </div>
+
+                <div class="hero-socials">
+                    <a href="mailto:gehad9864@gmail.com" aria-label="Email" class="social-btn">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M3 6.5h18v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Z"
+                                stroke="currentColor" stroke-width="1.6" />
+                            <path d="M3.5 6.8 12 13l8.5-6.2" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/gehad-gamal-150258374" target="_blank" rel="noopener"
+                        aria-label="LinkedIn" class="social-btn">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.6" />
+                            <path d="M7.5 10v6.2M7.5 7.6v.02M11.6 16.2V13c0-1.4.8-2.3 2-2.3 1.1 0 1.9.8 1.9 2.3v3.2"
+                                stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                        </svg>
+                    </a>
+                    <a href="https://github.com/gehad12444" target="_blank" rel="noopener" aria-label="GitHub"
+                        class="social-btn">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.5.1.65-.2.65-.5v-1.8c-2.6.6-3.2-1.1-3.2-1.1-.4-1.1-1-1.4-1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.35-1.1.6-1.4-2-.2-4.2-1-4.2-4.5 0-1 .35-1.8.9-2.4-.1-.2-.4-1.2.1-2.5 0 0 .8-.25 2.6.9a9 9 0 0 1 4.8 0c1.8-1.15 2.6-.9 2.6-.9.5 1.3.2 2.3.1 2.5.6.6.9 1.4.9 2.4 0 3.5-2.2 4.3-4.2 4.5.35.3.65.9.65 1.8v2.6c0 .3.15.6.65.5A9.5 9.5 0 0 0 12 2.5Z"
+                                stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-art" aria-hidden="true">
+                <div class="orbit-chip chip-1">&lt;/&gt;</div>
+                <div class="orbit-chip chip-2">{ }</div>
+                <div class="orbit-chip chip-3">CSS</div>
+                <div class="orbit-chip chip-4">JS</div>
+
+                <svg viewBox="0 0 420 420" class="avatar-svg">
+                    <defs>
+                        <linearGradient id="skinGrad" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="var(--skin-light)" />
+                            <stop offset="100%" stop-color="var(--skin)" />
+                        </linearGradient>
+                        <linearGradient id="screenGrad" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="var(--accent)" />
+                            <stop offset="100%" stop-color="var(--accent-2)" />
+                        </linearGradient>
+                    </defs>
+
+                    <!-- floor shadow -->
+                    <ellipse cx="210" cy="378" rx="130" ry="14" fill="var(--shadow-color)" />
+
+                    <!-- desk -->
+                    <rect x="60" y="300" width="300" height="16" rx="6" fill="var(--desk)" />
+                    <rect x="80" y="316" width="14" height="46" fill="var(--desk-dark)" />
+                    <rect x="326" y="316" width="14" height="46" fill="var(--desk-dark)" />
+
+                    <!-- plant -->
+                    <g class="sway">
+                        <rect x="66" y="272" width="26" height="28" rx="4" fill="var(--accent-2)" />
+                        <path d="M79 272c-4-18-20-24-28-22 2 10 14 20 28 22Z" fill="var(--plant)" />
+                        <path d="M79 272c6-20 22-24 30-20-4 10-16 20-30 20Z" fill="var(--plant)" />
+                        <path d="M79 272c-2-22 8-30 8-30 6 10 4 22-8 30Z" fill="var(--plant)" />
+                    </g>
+
+                    <!-- coffee cup -->
+                    <g>
+                        <rect x="332" y="282" width="20" height="18" rx="3" fill="var(--surface)" />
+                        <path d="M352 286h6a5 5 0 0 1 0 10h-6" fill="none" stroke="var(--surface)" stroke-width="3" />
+                        <path class="steam" d="M338 278c2-4-2-6 0-10" fill="none" stroke="var(--text-dim)"
+                            stroke-width="2" stroke-linecap="round" />
+                    </g>
+
+                    <!-- laptop -->
+                    <g class="float-slow">
+                        <rect x="150" y="230" width="120" height="80" rx="6" fill="var(--laptop)" />
+                        <rect x="158" y="238" width="104" height="60" rx="3" fill="var(--screen-bg)" />
+                        <rect x="158" y="238" width="104" height="60" rx="3" fill="url(#screenGrad)" opacity="0.14" />
+                        <rect id="codeLine1" x="166" y="248" width="46" height="5" rx="2.5" fill="var(--accent)" />
+                        <rect id="codeLine2" x="166" y="258" width="70" height="5" rx="2.5" fill="var(--text-dim)" />
+                        <rect id="codeLine3" x="166" y="268" width="34" height="5" rx="2.5" fill="var(--accent-2)" />
+                        <rect id="codeLine4" x="166" y="278" width="58" height="5" rx="2.5" fill="var(--text-dim)" />
+                        <rect x="140" y="308" width="140" height="10" rx="5" fill="var(--desk-dark)" />
+                    </g>
+
+                    <!-- chair back -->
+                    <path d="M150 190c-10 0-16 8-16 20v70h20v-70c0-6 4-10 10-10Z" fill="var(--chair)" />
+
+                    <!-- body -->
+                    <path d="M170 220c0-26 20-42 44-42s44 16 44 42v70h-88Z" fill="var(--top)" />
+
+                    <!-- arms -->
+                    <path d="M180 236c-10 6-18 18-16 30l10 26 14-6-8-22c-2-6 0-14 6-20Z" fill="var(--top)" />
+                    <path d="M248 236c10 6 18 18 16 30l-10 26-14-6 8-22c2-6 0-14-6-20Z" fill="var(--top)" />
+
+                    <!-- neck -->
+                    <rect x="200" y="168" width="20" height="20" fill="url(#skinGrad)" />
+
+                    <!-- head -->
+                    <circle cx="210" cy="150" r="30" fill="url(#skinGrad)" />
+
+                    <!-- hair back -->
+                    <path
+                        d="M180 148c0-24 14-42 30-42s30 18 30 42c0 4-1 8-2 12-6-4-10-16-10-16s-4 14-16 16c0 0-2-14-8-16-2 8-8 12-16 14-4-3-8-6-8-10Z"
+                        fill="var(--hair)" />
+                    <!-- ponytail -->
+                    <g class="sway-hair">
+                        <path d="M238 132c10 4 16 16 12 30-3 10-2 22 4 30-10-2-18-12-20-24-2-10-2-24 4-36Z"
+                            fill="var(--hair)" />
+                    </g>
+                    <!-- hair front -->
+                    <path d="M182 142c-2-22 12-38 28-38s30 16 28 38c-2-14-8-16-8-16s-6 10-14 10-12-10-14-10-6 12-20 16Z"
+                        fill="var(--hair)" />
+
+                    <!-- face details -->
+                    <circle cx="201" cy="150" r="2.4" fill="var(--face)" />
+                    <circle cx="219" cy="150" r="2.4" fill="var(--face)" />
+                    <path d="M203 160c3 3 11 3 14 0" stroke="var(--face)" stroke-width="2" fill="none"
+                        stroke-linecap="round" />
+                </svg>
+
+                <div class="glow-ring"></div>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-hint" aria-hidden="true">
+            <span></span>
+        </a>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+        <div class="section-inner about-grid">
+            <div class="about-text">
+                <p class="eyebrow">Get to know me</p>
+                <h2 class="section-title">About Me</h2>
+                <p class="body-text">
+                    I am a Computer Systems &amp; Software Engineering graduate with a strong passion for
+                    Front-End Development. I enjoy transforming ideas into responsive, user-friendly,
+                    and visually appealing web applications using modern technologies such as HTML, CSS,
+                    Bootstrap, JavaScript and React.
+                </p>
+                <p class="body-text">
+                    I am continuously improving my skills by building real-world projects, learning new
+                    technologies, and following best practices in web development. My goal is to create
+                    clean, efficient, and accessible applications while growing as a professional developer
+                    and contributing to meaningful projects.
+                </p>
+
+                <div class="about-contact">
+                    <div class="contact-chip">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 12 3a7 7 0 0 1 7 6.5C19 14.8 12 21 12 21Z"
+                                stroke="currentColor" stroke-width="1.5" />
+                            <circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="1.5" />
+                        </svg>
+                        Cairo, Egypt
+                    </div>
+                    <a href="mailto:gehad9864@gmail.com" class="contact-chip">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M3 6.5h18v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Z"
+                                stroke="currentColor" stroke-width="1.5" />
+                            <path d="M3.5 6.8 12 13l8.5-6.2" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        gehad9864@gmail.com
+                    </a>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stat"><span class="stat-num">8+</span><span class="stat-label">Projects Built</span>
+                    </div>
+                    <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Technologies</span>
+                    </div>
+                    <div class="stat"><span class="stat-num">2026</span><span class="stat-label">Fresh Graduate</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-visual" aria-hidden="true">
+                <div class="about-card card-1">
+                    <span class="code-symbol">&lt;/&gt;</span>
+                    <p>Software Engineering<br>Graduate</p>
+                </div>
+                <div class="about-card card-2">
+                    <span class="code-symbol">⚛</span>
+                    <p>React &amp;<br>Modern JS</p>
+                </div>
+                <div class="about-card card-3">
+                    <span class="code-symbol">✓</span>
+                    <p>Clean, Responsive<br>Code</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section section-soft" id="skills">
+        <div class="section-inner">
+            <p class="eyebrow center">What I work with</p>
+            <h2 class="section-title center">Skills &amp; Tools</h2>
+
+            <div class="skills-wrap">
+                <div class="skills-group">
+                    <h3 class="skills-heading">Front-End</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                                alt="HTML5">
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-card">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+                                alt="CSS3">
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-card">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                                alt="JavaScript">
+                            <span>JavaScript (ES6+)</span>
+                        </div>
+                        <div class="skill-card">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+                                alt="React">
+                            <span>React.js</span>
+                        </div>
+                        <div class="skill-card">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"
+                                alt="Bootstrap">
+                            <span>Bootstrap</span>
+                        </div>
+                        <div class="skill-card">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg"
+                                alt="Sass">
+                            <span>Sass</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-emoji">📱</span>
+                            <span>Responsive Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-group">
+                    <h3 class="skills-heading">Tools &amp; Technologies</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+                                alt="Git">
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-card">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
+                                alt="GitHub">
+                            <span>GitHub</span>
+                        </div>
+                        <div class="skill-card">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg"
+                                alt="Vite">
+                            <span>Vite</span>
+                        </div>
+                        <div class="skill-card">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
+                                alt="VS Code">
+                            <span>VS Code</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section" id="projects">
+        <div class="section-inner">
+            <p class="eyebrow center">My work</p>
+            <h2 class="section-title center">Projects</h2>
+            <p class="section-sub center">A selection of things I've designed and built — from landing pages to
+                interactive web apps.</p>
+
+            <div class="filters" id="filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="htmlcss">HTML &amp; CSS</button>
+                <button class="filter-btn" data-filter="bootstrap">Bootstrap</button>
+                <button class="filter-btn" data-filter="javascript">JavaScript</button>
+                <button class="filter-btn" data-filter="react">React</button>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid">
+
+                <article class="project-card" data-cat="htmlcss">
+                    <div class="project-top">
+                        <span class="project-tag">HTML &amp; CSS</span>
+                    </div>
+                    <h3>Personal Portfolio Landing Page</h3>
+                    <p>A modern and responsive landing page built using HTML and CSS. Focused on clean layout structure,
+                        responsive design, and a visually appealing user interface.</p>
+                    <div class="tech-tags"><span>HTML5</span><span>CSS3</span></div>
+                    <a href="https://gehad12444.github.io/My-project-HTML-and-CSS/" target="_blank" rel="noopener"
+                        class="project-link">Live Demo <span>→</span></a>
+                </article>
+
+                <article class="project-card" data-cat="htmlcss">
+                    <div class="project-top">
+                        <span class="project-tag">HTML &amp; CSS</span>
+                    </div>
+                    <h3>Creative Landing Page</h3>
+                    <p>A responsive website template designed with clean sections and organized content, demonstrating
+                        fundamental web design principles and responsive layouts.</p>
+                    <div class="tech-tags"><span>HTML5</span><span>CSS3</span></div>
+                    <a href="https://gehad12444.github.io/Project_1/" target="_blank" rel="noopener"
+                        class="project-link">Live Demo <span>→</span></a>
+                </article>
+
+                <article class="project-card" data-cat="htmlcss">
+                    <div class="project-top">
+                        <span class="project-tag">HTML &amp; CSS</span>
+                    </div>
+                    <h3>Leon Website Template</h3>
+                    <p>A modern website template created with HTML and CSS, featuring responsive sections, clean
+                        typography, and a user-friendly interface.</p>
+                    <div class="tech-tags"><span>HTML5</span><span>CSS3</span></div>
+                    <a href="https://gehad12444.github.io/HTMl_CSS_Templete_One/" target="_blank" rel="noopener"
+                        class="project-link">Live Demo <span>→</span></a>
+                </article>
+
+                <article class="project-card" data-cat="htmlcss">
+                    <div class="project-top">
+                        <span class="project-tag">HTML &amp; CSS</span>
+                    </div>
+                    <h3>Kasper Website Template</h3>
+                    <p>A responsive multi-section website template that emphasizes modern UI design and organized page
+                        structure using only HTML and CSS.</p>
+                    <div class="tech-tags"><span>HTML5</span><span>CSS3</span></div>
+                    <a href="https://gehad12444.github.io/HTMl_CSS_Templete_Two/" target="_blank" rel="noopener"
+                        class="project-link">Live Demo <span>→</span></a>
+                </article>
+
+                <article class="project-card" data-cat="javascript">
+                    <div class="project-top">
+                        <span class="project-tag">JavaScript</span>
+                    </div>
+                    <h3>E-Commerce Website</h3>
+                    <p>A responsive e-commerce website that allows users to browse products with an interactive
+                        interface. Built using JavaScript to add dynamic functionality and improve the shopping
+                        experience.</p>
+                    <div class="tech-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+                    <a href="https://gehad12444.github.io/Ecommerce-Website-Using-HTML-CSS-JS/" target="_blank"
+                        rel="noopener" class="project-link">Live Demo <span>→</span></a>
+                </article>
+
+                <article class="project-card" data-cat="htmlcss">
+                    <div class="project-top">
+                        <span class="project-tag">HTML &amp; CSS</span>
+                    </div>
+                    <h3>Modern Business Landing Page</h3>
+                    <p>A modern responsive landing page showcasing clean design, well-structured sections, and optimized
+                        layouts for different screen sizes.</p>
+                    <div class="tech-tags"><span>HTML5</span><span>CSS3</span></div>
+                    <a href="https://gehad12444.github.io/Project_Html-Css/" target="_blank" rel="noopener"
+                        class="project-link">Live Demo <span>→</span></a>
+                </article>
+
+                <article class="project-card" data-cat="bootstrap">
+                    <div class="project-top">
+                        <span class="project-tag">Bootstrap</span>
+                    </div>
+                    <h3>Destiny Website</h3>
+                    <p>A responsive website developed with Bootstrap and Sass, focusing on reusable components,
+                        responsive layouts, and organized styling architecture.</p>
+                    <div class="tech-tags"><span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>Sass</span>
+                    </div>
+                    <a href="https://gehad12444.github.io/Destiny-Project-Bootstrap-Sass/" target="_blank"
+                        rel="noopener" class="project-link">Live Demo <span>→</span></a>
+                </article>
+
+                <article class="project-card" data-cat="bootstrap">
+                    <div class="project-top">
+                        <span class="project-tag">Bootstrap</span>
+                    </div>
+                    <h3>Bondi Landing Page</h3>
+                    <p>A modern Bootstrap-based landing page featuring responsive sections, elegant UI components, and
+                        optimized layouts for desktop and mobile devices.</p>
+                    <div class="tech-tags"><span>HTML5</span><span>CSS3</span><span>Bootstrap</span></div>
+                    <a href="https://gehad12444.github.io/Bondi-Project-with-Bootstrap/" target="_blank" rel="noopener"
+                        class="project-link">Live Demo <span>→</span></a>
+                </article>
+
+            </div>
+
+            <p class="empty-state" id="emptyState">No projects in this category yet — check back soon!</p>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section section-soft" id="contact">
+        <div class="section-inner">
+            <p class="eyebrow center">Get in touch</p>
+            <h2 class="section-title center">Let's Work Together</h2>
+            <p class="section-sub center">Have a project in mind or just want to say hi? My inbox is always open.</p>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <a href="mailto:gehad9864@gmail.com" class="info-row">
+                        <span class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M3 6.5h18v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Z"
+                                    stroke="currentColor" stroke-width="1.5" />
+                                <path d="M3.5 6.8 12 13l8.5-6.2" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </span>
+                        <span><strong>Email</strong><br>gehad9864@gmail.com</span>
+                    </a>
+                    <a href="tel:+201016120782" class="info-row">
+                        <span class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M6.6 10.8c1.4 2.7 3.7 5 6.4 6.4l2.1-2.1c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C11 21 3 13 3 4.4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1L6.6 10.8Z"
+                                    stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                            </svg>
+                        </span>
+                        <span><strong>Phone</strong><br>+20 101 612 0782</span>
+                    </a>
+                    <div class="info-row">
+                        <span class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 12 3a7 7 0 0 1 7 6.5C19 14.8 12 21 12 21Z"
+                                    stroke="currentColor" stroke-width="1.5" />
+                                <circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </span>
+                        <span><strong>Location</strong><br>Cairo, Egypt</span>
+                    </div>
+                    <a href="https://www.linkedin.com/in/gehad-gamal-150258374" target="_blank" rel="noopener"
+                        class="info-row">
+                        <span class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor"
+                                    stroke-width="1.5" />
+                                <path d="M7.5 10v6.2M7.5 7.6v.02M11.6 16.2V13c0-1.4.8-2.3 2-2.3 1.1 0 1.9.8 1.9 2.3v3.2"
+                                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                            </svg>
+                        </span>
+                        <span><strong>LinkedIn</strong><br>gehad-gamal-150258374</span>
+                    </a>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <a href="#home" class="logo">Portfolio<span class="dot">.</span></a>
+            <nav class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="hero-socials">
+                <a href="mailto:gehad9864@gmail.com" aria-label="Email" class="social-btn">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M3 6.5h18v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Z" stroke="currentColor"
+                            stroke-width="1.6" />
+                        <path d="M3.5 6.8 12 13l8.5-6.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/gehad-gamal-150258374" target="_blank" rel="noopener"
+                    aria-label="LinkedIn" class="social-btn">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.6" />
+                        <path d="M7.5 10v6.2M7.5 7.6v.02M11.6 16.2V13c0-1.4.8-2.3 2-2.3 1.1 0 1.9.8 1.9 2.3v3.2"
+                            stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                    </svg>
+                </a>
+                <a href="https://github.com/gehad12444" target="_blank" rel="noopener" aria-label="GitHub"
+                    class="social-btn">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path
+                            d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.5.1.65-.2.65-.5v-1.8c-2.6.6-3.2-1.1-3.2-1.1-.4-1.1-1-1.4-1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.35-1.1.6-1.4-2-.2-4.2-1-4.2-4.5 0-1 .35-1.8.9-2.4-.1-.2-.4-1.2.1-2.5 0 0 .8-.25 2.6.9a9 9 0 0 1 4.8 0c1.8-1.15 2.6-.9 2.6-.9.5 1.3.2 2.3.1 2.5.6.6.9 1.4.9 2.4 0 3.5-2.2 4.3-4.2 4.5.35.3.65.9.65 1.8v2.6c0 .3.15.6.65.5A9.5 9.5 0 0 0 12 2.5Z"
+                            stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <p class="footer-note">© 2026 Gehad Gamal. Built with HTML, CSS &amp; JavaScript.</p>
+    </footer>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
